@@ -17,7 +17,7 @@ Planeteers is a CLI game modeled on _Captain Planet and the Planeteers_ which is
 * Main texts and conversations in resource files
 * Colorful console output
 * Loan and Save game based on Serialization
-* ? random power weakness of Enemy
+* ? random Enemy weakness on Planeteers powers
 
 ## Iteration 2
 * Implement all missing continents and missions with usage of all Enemies
