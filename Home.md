@@ -4,7 +4,7 @@ Planeteers is a CLI game modeled on _Captain Planet and the Planeteers_ which is
 ## Ineration 1
 **Release: 17.05.2016**
 * Implement a basic architecture
-* CLI* Helper
+* CLI Helper
 * Parameterizing console commands
 * Utils classes based in Singleton pattern
 * Introduce Player and Enemy classes
