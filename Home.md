@@ -7,9 +7,9 @@ Planeteers is a CLI game modeled on _Captain Planet and the Planeteers_ which is
 * CLI Helper
 * Parameterizing console commands
 * Utils classes based in Singleton pattern
-* Introduce Player and Enemy classes
-* Introduce Captain Planet based on Observer pattern
+* Introduce Positive Characters and Negative Characters classes
 * Level and mission implemented based in Factory pattern
+* Negative Characters accessible via Factory pattern
 * Describe first continent (Europe) and its 2 missions
 * Implement fight algorithms
 * Introduce Gaia as a narrator
@@ -17,15 +17,16 @@ Planeteers is a CLI game modeled on _Captain Planet and the Planeteers_ which is
 * Main texts and conversations in resource files
 * Colorful console output
 * Loan and Save game based on Serialization
-* ? random Enemy weakness on Planeteers powers
 
 ## Iteration 2
-* Implement all missing continents and missions with usage of all Enemies
+* Implement all missing continents and missions with usage of all Negative Characters
 * Introduce map for each level
-* Allow player to make decisions in scenario (not fixed scenario)
-* Start game with one Planeteer and gradually meet other
+* Allow Player to make decisions in scenario (not fixed scenario)
+* Start game with one Positive Character and gradually meet other
+* Random Negative Characters weakness on Positive Characters powers
+* Introduce Captain Planet based on Observer pattern
 
 ## Iteration 3
 * Introduce multilingualism
-* Escape from fight
+* Escape from Fight
 * Small fights between battles with main enemies (random as a result of exploring map)
