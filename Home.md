@@ -2,7 +2,7 @@
 Planeteers is a CLI game modeled on _Captain Planet and the Planeteers_ which is an American animated environmentalist television program. See more on [Wikipedia](https://en.wikipedia.org/wiki/Captain_Planet_and_the_Planeteers).
 
 ## Ineration 1
-**Release: **
+**Release: ...**
 * Implement a basic architecture
 * CLI Helper
 * Parameterizing console commands
